@@ -1,5 +1,22 @@
 Welcome to the primes wiki!
 
+### Setup
+
+Add this as a dependency to your shard.yml file and run `shards install`:
+
+```
+  primes:
+    github: dkhofer/primes
+    branch: master
+```
+
+Then just add `require "primes"` to any file that needs to use it.  Then you can do things like:
+
+```
+57.prime?
+720.factorization
+```
+
 ### Factorization timings
 
 Done on my laptop.
