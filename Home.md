@@ -1,6 +1,8 @@
 Welcome to the primes wiki!
 
-### Timings
+### Factorization timings
+
+Done on my laptop.
 
 ```
 2^67 - 1 = 147573952589676412927:
