@@ -1,7 +1,22 @@
 Welcome to the primes wiki!
 
-## TODO
+### Timings
 
-* Use more advanced algorithms (instead of just dividing by numbers up to sqrt(n) for prime?, and similarly for factorization).
+```
+2^67 - 1 = 147573952589676412927:
+[[193707721, 1], [761838257287, 1]]
+14.74 seconds
 
-Pull requests welcome.
+2^256 + 1 = 93461639715357977769163558199606896584051237541638188580280321:
+[[1238926361552897, 1], [93461639715357977769163558199606896584051237541638188580280321, 1]]
+40.27 seconds
+```
+
+### TODO
+
+Implement the following factorization algorithms:
+* Williams's P + 1 method
+* The elliptic curve method
+* Quadratic sieve
+
+Pull requests and bug reports welcome!
