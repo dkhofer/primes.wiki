@@ -31,6 +31,10 @@ Done on my laptop.
 40.27 seconds
 ```
 
+### Factoring algorithm
+
+Details here: https://github.com/dkhofer/primes/wiki/Factorization-algorithm
+
 ### TODO
 
 Implement the following factorization algorithms:
