@@ -6,4 +6,4 @@ For other values of `k` we do a similar binary search, except starting at a smal
 
 So that's the basic idea for one value of `k`.  The other detail is how many possible values of `k` there can be, but fortunately the answer is no more than `O(log n)`, since `2 ^ ((log n) + 1) > n`, and 2 is the smallest possible value for `x`.  So the overall timing is `O((log n) ^ 4)`, assuming exponentiation takes time `O((log n) ^ 3)` time, which makes this test perfectly reasonable to use when trying to factor a number.
 
-Another way of finding a square root or some other perfect root of `n` is Newton's method: https://en.wikipedia.org/wiki/Newton%27s_method  It is asymptotically the same as binary search but seems to be faster in practice.
+Another way of finding a square root or some other perfect root of `n` is Newton's method: https://en.wikipedia.org/wiki/Newton%27s_method  It is asymptotically the same as binary search but seems to be faster in practice, but I'm less familiar with it so I haven't tried implementing it yet.
