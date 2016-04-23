@@ -59,4 +59,6 @@ Implement the following factorization algorithms:
 * The elliptic curve method
 * Quadratic sieve
 
-Pull requests and bug reports welcome!
+Parallelize the parts of the factorization algorithm that can be.
+
+#### Pull requests and bug reports welcome!
