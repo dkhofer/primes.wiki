@@ -17,6 +17,23 @@ Then just add `require "primes"` to any file that needs to use it.  Then you can
 720.factorization
 ```
 
+### Command-line clients
+
+To build binaries, just run `make` at the top level and they will be created in the `bin/` directory.
+
+```
+$ make
+mkdir -p ./bin
+crystal build --release -o bin/cr-factor command-line/factor.cr
+crystal build --release -o bin/is-prime command-line/is_prime.cr
+$ bin/cr-factor 761838257287761838257287761838257337
+761838257287761838257287761838257337: 7 43 47 3391 51613 2354873 130660417379158169
+$ bin/is-prime 761838257287761838257287761838257339
+true
+```
+
+The `cr-factor` program has times just a smidgen slower than GNU's factor program: http://www.gnu.org/software/coreutils/manual/html_node/factor-invocation.html
+
 ### Factorization timings
 
 Done on my laptop.
