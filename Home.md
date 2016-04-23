@@ -32,7 +32,7 @@ $ bin/is-prime 761838257287761838257287761838257339
 true
 ```
 
-The `cr-factor` program has times just a smidgen slower than GNU's factor program: http://www.gnu.org/software/coreutils/manual/html_node/factor-invocation.html
+The `cr-factor` program has times just a smidgen slower than GNU's factor program, at least on a mac laptop: http://www.gnu.org/software/coreutils/manual/html_node/factor-invocation.html
 
 ### Factorization timings
 
